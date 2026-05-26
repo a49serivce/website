@@ -166,7 +166,7 @@ const technologies = [
     category: "room-acoustics-measurement",
     type: "NTi Audio",
     description: "무지향성 스피커 전용 파워앰프",
-    image: "https://www.nti-audio.com/portals/0/02-products/PA3/PA3-600x300.jpg"
+    image: "equipments/room-acoustics-measurement/nti_pa3.jpeg"
   },
   {
     id: 22,
@@ -214,7 +214,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "NTi Audio",
     description: "마이크로폰 지향성 측정용 턴테이블",
-    image: "https://www.nti-audio.com/Portals/0/easygalleryimages/1/98/turntable%20tt01%20detail.jpg"
+    image: "equipments/speaker-microphone-measurement/nti_turntable.png"
   },
   {
     id: 28,

@@ -166,7 +166,7 @@ const technologies = [
     category: "room-acoustics-measurement",
     type: "NTi Audio",
     description: "Dedicated power amplifier for omnidirectional speakers",
-    image: "https://www.nti-audio.com/portals/0/02-products/PA3/PA3-600x300.jpg"
+    image: "equipments/room-acoustics-measurement/nti_pa3.jpeg"
   },
   {
     id: 22,
@@ -214,7 +214,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "NTi Audio",
     description: "Turntable for measuring microphone directivity",
-    image: "https://www.nti-audio.com/Portals/0/easygalleryimages/1/98/turntable%20tt01%20detail.jpg"
+    image: "equipments/speaker-microphone-measurement/nti_turntable.png"
   },
   {
     id: 28,
