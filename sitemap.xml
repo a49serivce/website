@@ -4,38 +4,68 @@
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Gemini -->
 
 <url>
   <loc>https://www.a49.co.kr/index.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://www.a49.co.kr/technology.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
+  <loc>https://www.a49.co.kr/about_us.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/history.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/development.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://www.a49.co.kr/service.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://www.a49.co.kr/research.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.a49.co.kr/achievement.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.a49.co.kr/about_us.html</loc>
-  <lastmod>2024-07-29T09:39:59+00:00</lastmod>
+  <loc>https://www.a49.co.kr/equipments.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
+<!-- English Pages -->
+<url>
+  <loc>https://www.a49.co.kr/index_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/about_us_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/history_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/development_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/service_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.a49.co.kr/equipments_en.html</loc>
+  <lastmod>2026-07-23T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
 
 </urlset>
