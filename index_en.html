@@ -24,10 +24,11 @@
 
   gtag('config', 'G-5408D18K1Z');
 </script>
+    <link rel="stylesheet" href="studio.css">
 </head>
-<body>
+<body class="page-index" id="top">
     <header class="header">
-        <div class="container"> 
+        <div class="container">
             <nav class="nav">
                 <div class="logo">
                     <a href="index_en.html" class="logo-link">
@@ -36,7 +37,7 @@
                     <span class="logo-tagline">We make standard audio</span>
                 </div>
                 <ul class="nav-links">
-                    <li><a href="index_en.html">Home</a></li>
+                    <li><a aria-current="page" href="index_en.html">Home</a></li>
                     <li><a href="about_us_en.html">About us</a></li>
                     <li><a href="history_en.html">History</a></li>
                     <li><a href="development_en.html">Development</a></li>
@@ -59,69 +60,70 @@
 
     <main class="main">
         <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero__content">
-                <h1 class="hero__title">A49</h1>
-                <p class="hero__tagline">We make standard audio</p>
-            </div>
-        </section>
-
-        <!-- Slideshow Section -->
-        <section class="slideshow-section">
-            <div class="slideshow-container">
+        <section class="slideshow-container" aria-label="Facilities and equipment">
                 <div class="slideshow-track">
                     <div class="slide active">
-                        <img src="assets/images/slideshow/slideshow_1.jpg" alt="Anechoic chamber">
+                        <img fetchpriority="high" src="assets/web/slideshow_1.webp" alt="Anechoic chamber">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_2.jpg" alt="Dolby room">
+                        <img src="assets/web/slideshow_2.webp" alt="Dolby room">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_3.jpg" alt="Audio Precision Analyzer">
+                        <img src="assets/web/slideshow_3.webp" alt="Audio Precision Analyzer">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_4.jpg" alt="KLIPPEL Analyzer">
+                        <img src="assets/web/slideshow_4.webp" alt="KLIPPEL Analyzer">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_5.jpg" alt="Audio Precision APx555">
+                        <img src="assets/web/slideshow_5.webp" alt="Audio Precision APx555">
                         <div class="slide-overlay"></div>
                     </div>
                 </div>
-                <div class="slideshow-indicators">
-                    <span class="indicator active" data-slide="0"></span>
-                    <span class="indicator" data-slide="1"></span>
-                    <span class="indicator" data-slide="2"></span>
-                    <span class="indicator" data-slide="3"></span>
-                    <span class="indicator" data-slide="4"></span>
+
+                <div class="container hero">
+                    <div class="hero__content">
+                        <h1>We make <br><span>standard audio</span></h1>
+                    </div>
+                    <div class="console">
+                        <button class="slideshow-arrow prev" aria-label="Previous slide">←</button>
+                        <button type="button" class="playback" data-pause="Pause slideshow" data-play="Play slideshow" aria-label="Pause slideshow">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                <path class="pause-icon" d="M3 2h3v12H3zM10 2h3v12h-3z"/>
+                                <path class="play-icon" d="M3 1l11 7-11 7z"/>
+                            </svg>
+                        </button>
+                        <button class="slideshow-arrow next" aria-label="Next slide">→</button>
+                    </div>
                 </div>
-                <button class="slideshow-arrow prev" aria-label="Previous slide">&#10094;</button>
-                <button class="slideshow-arrow next" aria-label="Next slide">&#10095;</button>
-            </div>
         </section>
 
-        <!-- Company Introduction -->
         <section class="description-section">
             <div class="container">
                 <div class="description-content">
                     <h2 class="description-title">Providing Total Audio Solutions</h2>
-                    <p class="description-text">We provide the best sound quality for audio equipment by utilizing precise acoustic measurement and analysis by acoustic engineering experts and the cutting-edge sound technology.</p>
                     <div class="services-grid">
-                        <div class="service-item">
+                        <a class="service-item" href="service_en.html">
+                            <span class="service-number" aria-hidden="true">01</span>
                             <h3>Acoustic Design</h3>
                             <p>We provide the best sound for various sites such as listening rooms, studios, concert halls, and exhibition spaces.</p>
-                        </div>
-                        <div class="service-item">
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="service-item" href="service_en.html">
+                            <span class="service-number" aria-hidden="true">02</span>
                             <h3>Acoustic Tuning</h3>
                             <p>We provide the best sound that was previously impossible through international standard acoustic measurement and analysis equipment, AI audio, and the cutting-edge audio signal processing.</p>
-                        </div>
-                        <div class="service-item">
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="service-item" href="development_en.html">
+                            <span class="service-number" aria-hidden="true">03</span>
                             <h3>Product Development</h3>
                             <p>We develop and supply cost-effective products using the cutting-edge acoustic engineering theories and acoustic measurement and analysis equipment.</p>
-                        </div>
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -144,14 +146,14 @@
                         <li>Acoustic Technology Services</li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-contact">
                     <h4>Contact</h4>
-                    <p>Phone: 010-2711-1707</p>
+                    <p>Phone: <a href="tel:+821027111707">010-2711-1707</a></p>
                     <p>Email: <a href="mailto:a49service@a49.co.kr">a49service@a49.co.kr</a></p>
                     <p>Address: 704, Samsung Suite Officetel, 678 Hosu-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, 10364, Republic of Korea</p>
                 </div>
-                
+
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 A49 Inc. All rights reserved.</p>

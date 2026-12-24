@@ -12,7 +12,7 @@
 
 .service-items-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 2rem;
 }
 
@@ -21,13 +21,6 @@
     border-radius: 12px;
     border: 1px solid rgba(192, 192, 192, 0.2);
     padding: 1rem;
-    transition: var(--transition);
-}
-
-.service-item-card:hover {
-    transform: translateY(-8px);
-    border-color: var(--silver);
-    box-shadow: 0 10px 20px rgba(192, 192, 192, 0.1);
 }
 
 .service-item-card h4 {
@@ -40,3 +33,10 @@
     color: var(--light-gray);
     line-height: 1.6;
 }
+
+.service-category + .service-category { margin-top: 3rem; }
+.service-items-grid { gap: 1.2rem; }
+.category-title { font-size: 1.6rem; color: #eee; }
+.service-item-card { padding: 1.4rem; }
+.service-item-card h4 { font-size: 1.15rem; font-weight: 600; margin-bottom: .65rem; }
+.service-item-card p { color: #ccc; margin: 0; line-height: 1.75; }

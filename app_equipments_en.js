@@ -46,7 +46,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "A49",
     description: "Turntable device for measuring speaker acoustic radiation characteristics",
-    image: "equipments/speaker-microphone-measurement/turntable4.png"
+    image: "assets/web/turntable4.webp"
   },
   {
     id: 7,
@@ -54,7 +54,7 @@ const technologies = [
     category: "speaker-design-software",
     type: "Loudsoft",
     description: "Loudspeaker unit diaphragm design and analysis software",
-    image: "equipments/speaker-design-software/fine-cone-hero.jpg"
+    image: "assets/web/fine-cone-hero.webp"
   },
   {
     id: 8,
@@ -86,7 +86,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Audio Precision",
     description: "International standard electro-acoustic measurement and analysis equipment",
-    image: "equipments/speaker-microphone-measurement/APx555-B-Series.png"
+    image: "assets/web/APx555-B-Series.webp"
   },
   {
     id: 12,
@@ -118,7 +118,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Klippel",
     description: "International standard loudspeaker measurement and analysis equipment",
-    image: "equipments/speaker-microphone-measurement/klippel production analyzer.png"
+    image: "assets/web/klippel-production-analyzer.webp"
   },
   {
     id: 16,
@@ -142,7 +142,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Audio Graph",
     description: "Precise active load for power amplifiers",
-    image: "https://www.audiograph.se/wp-content/uploads/2013/10/slide1_Layer_1_PowerCube_front_0001_active_loadbox.png"
+    image: "assets/catalog/loadbox.webp"
   },
   {
     id: 19,
@@ -158,7 +158,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Listen Inc",
     description: "Power supply and control unit for measurement microphones",
-    image: "https://www.listeninc.com/wp/media/SoundConnect_front_left.jpg"
+    image: "assets/catalog/soundconnect.jpg"
   },
   {
     id: 21,
@@ -174,7 +174,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Larson Davis",
     description: "Measurement microphone calibrator",
-    image: "https://www.larsondavis.com/images/librariesprovider2/product/cal200/ld-cal200-precision-sound-level-calibrator.jpg?Status=Master&sfvrsn=4c0a8df0_5"
+    image: "assets/catalog/cal200.jpg"
   },
   {
     id: 23,
@@ -190,7 +190,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Sontek",
     description: "Anechoic room for acoustic measurement",
-    image: "equipments/speaker-microphone-measurement/anechoic-chamber.jpg"
+    image: "assets/web/anechoic-chamber.webp"
   },
   {
     id: 25,
@@ -198,7 +198,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "Bruel & Kjaer",
     description: "Power amplifier for acoustic measurement",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKafkOSQ8uOj0G7Mrygep_Dp-4qxwmveOs4g&s"
+    image: "assets/catalog/2716-c.jpg"
   },
   {
     id: 26,
@@ -206,7 +206,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "NTi Audio",
     description: "International standard multi-function audio and acoustic analysis equipment",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS7fzoxD9g-efwhXCCW7U1SL_MlUSFtGxCaQ&s"
+    image: "assets/catalog/fx100.jpg"
   },
   {
     id: 27,
@@ -214,7 +214,7 @@ const technologies = [
     category: "speaker-microphone-measurement",
     type: "NTi Audio",
     description: "Turntable for measuring microphone directivity",
-    image: "equipments/speaker-microphone-measurement/nti_turntable.png"
+    image: "assets/web/nti_turntable.webp"
   },
   {
     id: 28,
@@ -238,7 +238,7 @@ const technologies = [
     category: "miscellaneous-test-equipment",
     type: "Tektronix",
     description: "Digital oscilloscope for analyzing electrical signal waveforms",
-    image: "equipments/miscellaneous-test-equipment/Tektronix_TDS2024B.jpeg"
+    image: "assets/web/Tektronix_TDS2024B.webp"
   },
   {
     id: 31,
@@ -254,7 +254,7 @@ const technologies = [
     category: "miscellaneous-test-equipment",
     type: "Lecroy",
     description: "Voltage attenuator for power measurement",
-    image: "equipments/miscellaneous-test-equipment/AP020 2.png"
+    image: "assets/web/AP020-2.webp"
   },
   {
     id: 33,
@@ -278,260 +278,6 @@ const technologies = [
     category: "room-acoustics-measurement",
     type: "A49",
     description: "Dolby Atmos demonstration for immersive audio contents production and evaluation",
-    image: "equipments/miscellaneous-test-equipment/dolby-room.jpg"
+    image: "assets/web/dolby-room.webp"
   }
 ];
-
-// Global variables
-let currentFilter = 'all';
-let technologyGrid = null;
-let categoryButtons = null;
-
-// Create technology card HTML
-function createTechnologyCard(tech) {
-  return `
-    <div class="tech-card" data-category="${tech.category}" data-id="${tech.id}">
-      <img src="${tech.image}" alt="${tech.name}" class="tech-card__image" loading="lazy" onerror="this.style.display='none'">
-      <div class="tech-card__content">
-        <div class="tech-card__header">
-          <h3 class="tech-card__name">${tech.name}</h3>
-          <span class="tech-card__type">${tech.type}</span>
-        </div>
-        <p class="tech-card__description">${tech.description}</p>
-      </div>
-    </div>
-  `;
-}
-
-// Render technology cards with animation
-function renderTechnology(filter = 'all') {
-  if (!technologyGrid) return;
-  
-  let filteredTech = technologies;
-  
-  if (filter !== 'all') {
-    filteredTech = technologies.filter(tech => tech.category === filter);
-  }
-  
-  // Clear existing content
-  technologyGrid.innerHTML = '';
-  
-  // Add filtered cards
-  filteredTech.forEach((tech, index) => {
-    const cardHTML = createTechnologyCard(tech);
-    technologyGrid.insertAdjacentHTML('beforeend', cardHTML);
-  });
-  
-  // Add staggered animation
-  const cards = technologyGrid.querySelectorAll('.tech-card');
-  cards.forEach((card, index) => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(20px)';
-    
-    setTimeout(() => {
-      card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-      card.style.opacity = '1';
-      card.style.transform = 'translateY(0)';
-    }, index * 50);
-  });
-}
-
-// Handle category filtering
-function handleCategoryFilter(category) {
-  if (currentFilter === category) return;
-  
-  currentFilter = category;
-  
-  // Update active button
-  if (categoryButtons) {
-    categoryButtons.forEach(btn => {
-      btn.classList.remove('category-btn--active');
-      if (btn.dataset.category === category) {
-        btn.classList.add('category-btn--active');
-      }
-    });
-  }
-  
-  // Render filtered technology with animation
-  renderTechnology(category);
-}
-
-// Initialize category buttons
-function initializeCategoryButtons() {
-  categoryButtons = document.querySelectorAll('.category-btn');
-  
-  categoryButtons.forEach(button => {
-    button.addEventListener('click', (e) => {
-      e.preventDefault();
-      const category = button.dataset.category;
-      handleCategoryFilter(category);
-    });
-  });
-}
-
-// Initialize the grid
-function initializeGrid() {
-  technologyGrid = document.getElementById('technology-grid');
-  if (!technologyGrid) {
-    console.error('Technology grid element not found');
-    return;
-  }
-  
-  // Initial render
-  renderTechnology('all');
-}
-
-// Handle image loading errors
-function handleImageError(event) {
-  const img = event.target;
-  img.style.display = 'none';
-  
-  // Add a placeholder or alternative styling
-  const card = img.closest('.tech-card');
-  if (card) {
-    card.classList.add('tech-card--no-image');
-  }
-}
-
-// Smooth scrolling for anchor links
-function initializeSmoothScrolling() {
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      e.preventDefault();
-      const target = document.querySelector(this.getAttribute('href'));
-      if (target) {
-        target.scrollIntoView({
-          behavior: 'smooth',
-          block: 'start'
-        });
-      }
-    });
-  });
-}
-
-// Mobile navigation toggle
-function initializeMobileNav() {
-  const createMobileToggle = () => {
-    const nav = document.querySelector('.nav');
-    const header = document.querySelector('.header');
-    
-    if (window.innerWidth <= 768) {
-      if (!header.querySelector('.nav-toggle')) {
-        const toggle = document.createElement('button');
-        toggle.className = 'nav-toggle';
-        toggle.innerHTML = '☰';
-        toggle.setAttribute('aria-label', 'Toggle navigation');
-        toggle.style.cssText = `
-          background: none;
-          border: none;
-          color: #d4af37;
-          font-size: 24px;
-          cursor: pointer;
-          display: block;
-          padding: 8px;
-          transition: transform 0.3s ease;
-        `;
-        
-        toggle.addEventListener('click', () => {
-          nav.classList.toggle('nav--open');
-          toggle.style.transform = nav.classList.contains('nav--open') ? 'rotate(90deg)' : 'rotate(0deg)';
-        });
-        
-        header.querySelector('.header__content').appendChild(toggle);
-        
-        // Add mobile nav styles
-        if (nav && !nav.classList.contains('nav--mobile-ready')) {
-          nav.classList.add('nav--mobile-ready');
-          nav.style.cssText = `
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            background: #000;
-            flex-direction: column;
-            padding: 20px;
-            transform: translateY(-100%);
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            border-top: 1px solid #333;
-          `;
-          
-          const style = document.createElement('style');
-          style.textContent = `
-            .nav--open {
-              transform: translateY(0) !important;
-              opacity: 1 !important;
-              visibility: visible !important;
-            }
-          `;
-          document.head.appendChild(style);
-        }
-      }
-    } else {
-      // Remove mobile toggle on larger screens
-      const toggle = header.querySelector('.nav-toggle');
-      if (toggle) {
-        toggle.remove();
-      }
-      
-      // Reset nav styles
-      if (nav) {
-        nav.style.cssText = '';
-        nav.classList.remove('nav--open', 'nav--mobile-ready');
-      }
-    }
-  };
-  
-  // Create toggle on load and resize
-  createMobileToggle();
-  window.addEventListener('resize', createMobileToggle);
-}
-
-// Initialize intersection observer for animations
-function initializeIntersectionObserver() {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('tech-card--visible');
-      }
-    });
-  }, {
-    threshold: 0.1,
-    rootMargin: '50px'
-  });
-  
-  // Observe existing cards
-  const observeCards = () => {
-    const cards = document.querySelectorAll('.tech-card:not(.tech-card--visible)');
-    cards.forEach(card => observer.observe(card));
-  };
-  
-  // Initial observation
-  setTimeout(observeCards, 100);
-  
-  // Re-observe after filtering
-  document.addEventListener('filter-complete', observeCards);
-}
-
-// Main initialization function
-function initialize() {
-  // Initialize components
-  initializeGrid();
-  initializeCategoryButtons();
-  initializeSmoothScrolling();
-  initializeMobileNav();
-  initializeIntersectionObserver();
-  
-  // Add global error handling for images
-  document.addEventListener('error', handleImageError, true);
-  
-  console.log('A49 Technology page initialized successfully');
-}
-
-// Wait for DOM to be ready
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initialize);
-} else {
-  initialize();
-}

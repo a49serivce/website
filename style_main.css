@@ -29,3 +29,10 @@ body {
     max-width: 600px;
     margin: 0 auto;
 }
+
+.section-header { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.section-header h2 { font-weight: 400; font-size: clamp(2rem, 4vw, 2.75rem); }
+.section-header p:empty { display: none; }
+@media (max-width: 768px) {
+    .main { padding: 9rem 0 3.5rem; }
+}
