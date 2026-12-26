@@ -25,10 +25,11 @@
 
   gtag('config', 'G-5408D18K1Z');
 </script>
+    <link rel="stylesheet" href="studio.css">
 </head>
-<body>
+<body class="page-development" id="top">
     <header class="header">
-        <div class="container"> 
+        <div class="container">
             <nav class="nav">
                 <div class="logo">
                     <a href="index.html" class="logo-link">
@@ -40,7 +41,7 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about_us.html">About us</a></li>
                     <li><a href="history.html">History</a></li>
-                    <li><a href="development.html">Development</a></li>
+                    <li><a aria-current="page" href="development.html">Development</a></li>
                     <li><a href="service.html">Service</a></li>
                     <li><a href="equipments.html">Equipments</a></li>
                     <li class="lang-switcher-container">
@@ -63,7 +64,7 @@
     <main class="main main--development">
         <div class="container">
             <div class="section-header">
-                <h2>Development</h2>
+                <h1>Development</h1>
                 <p></p>
             </div>
 
@@ -71,7 +72,7 @@
                 <!-- Cables -->
                 <div class="development-card" data-development="cables">
                     <div class="development-image">
-                        <img src="assets/images/development/research_1.jpeg" alt="오디오 케이블 x1">
+                        <img src="assets/web/research_1.webp" alt="오디오 케이블 x1">
                         <div class="development-overlay">
                             <button class="btn btn--primary">자세히 보기</button>
                         </div>
@@ -90,7 +91,7 @@
                 <!-- Acoustic Machine -->
                 <div class="development-card" data-development="panels">
                     <div class="development-image">
-                        <img src="assets/images/development/research_2.jpg" alt="음향기기 AP">
+                        <img src="assets/web/research_2.webp" alt="음향기기 AP">
                         <div class="development-overlay">
                             <button class="btn btn--primary">자세히 보기</button>
                         </div>
@@ -110,7 +111,7 @@
                 <!-- Speakers System -->
                 <div class="development-card" data-development="subwoofers">
                     <div class="development-image">
-                        <img src="assets/images/development/research_3.jpg" alt="서브우퍼 스피커 연구">
+                        <img src="assets/web/research_3.webp" alt="서브우퍼 스피커 연구">
                         <div class="development-overlay">
                             <button class="btn btn--primary">자세히 보기</button>
                         </div>
@@ -136,23 +137,23 @@
             <button class="modal-close">&times;</button>
             <div class="modal-body">
                 <div class="development-detail-image">
-                    <img src="" alt="" id="modalImage">
+                    <img alt="" id="modalImage">
                 </div>
                 <div class="development-detail-info">
                     <h2 id="modalTitle"></h2>
                     <p class="development-detail-category" id="modalCategory"></p>
                     <p class="development-detail-description" id="modalDescription"></p>
-                    
+
                     <div class="development-specifications">
                         <h3>주요 특징</h3>
                         <ul id="modalFeatures"></ul>
                     </div>
-                    
+
                     <div class="development-specifications">
                         <h3>기술 사양</h3>
                         <div id="modalSpecs"></div>
                     </div>
-                    
+
                     <div class="development-actions">
                         <button class="btn btn--primary btn--full-width">문의하기</button>
                     </div>
@@ -161,7 +162,7 @@
         </div>
     </div>
 
-    
+
 
     <footer class="footer">
         <div class="container">
@@ -179,14 +180,14 @@
                         <li>음향 기술 용역</li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-contact">
                     <h4>연락처</h4>
-                    <p>전화: 010-2711-1707</p>
+                    <p>전화: <a href="tel:+821027111707">010-2711-1707</a></p>
                     <p>이메일: <a href="mailto:a49service@a49.co.kr">a49service@a49.co.kr</a></p>
                     <p>주소: 경기도 고양시 일산동구 호수로 678 삼성스위트오피스텔 704호 (우편번호: 10364)</p>
                 </div>
-                
+
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 (주)에이49. All rights reserved.</p>

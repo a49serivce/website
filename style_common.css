@@ -237,7 +237,7 @@ html {
   font-family: var(--font-family-base);
   line-height: var(--line-height-normal);
   color: var(--color-text);
-  background-color: var(--color-background);
+  background-color: var(--a49-black);
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
   scroll-behavior: smooth;
@@ -668,8 +668,9 @@ select.form-control {
   border: 1px solid var(--color-border-secondary);
 }
 
-/* Smooth scrolling */
+/* Keep the page background behind the footer during overscroll. */
 html {
+    overscroll-behavior-y: none;
     scroll-behavior: smooth;
 }
 
@@ -714,7 +715,7 @@ html {
   font-family: var(--font-family-base);
   line-height: var(--line-height-normal);
   color: var(--color-text);
-  background-color: var(--color-background);
+  background-color: var(--a49-black);
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
   scroll-behavior: smooth;
@@ -889,4 +890,39 @@ select.form-control {
     html {
         font-size: 16px;
     }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* Keep Korean words together, but allow long identifiers to wrap. */
+.main, .footer {
+    overflow-wrap: anywhere;
+    text-wrap: pretty;
+}
+:lang(ko):is(.main, .footer) { word-break: keep-all; }
+.main :is(h2, h3, h4) { text-wrap: balance; line-height: 1.35; }
+.footer .footer-content {
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 2rem;
+    text-align: left;
+}
+.footer .footer-content :is(p, li) {
+    font-size: .94rem;
+    line-height: 1.65;
+    color: #ccc;
+    padding-left: 0;
+}
+.footer .footer-content h4 { color: #eee; margin-bottom: .8rem; }
+.footer .footer-contact a { color: #eee; text-decoration: underline; text-underline-offset: .22em; }
+.footer .footer-bottom p { color: #aaa; font-size: .86rem; margin: 0; }
+@media (max-width: 768px) {
+    .footer .footer-content { grid-template-columns: 1fr; }
+    .footer-content > div, .footer-content :is(li, p):last-child { margin-bottom: 0; }
+    .main .container, .footer .container { padding-inline: 1.25rem; }
 }

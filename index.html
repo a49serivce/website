@@ -24,10 +24,11 @@
 
   gtag('config', 'G-5408D18K1Z');
 </script>
+    <link rel="stylesheet" href="studio.css">
 </head>
-<body>
+<body class="page-index" id="top">
     <header class="header">
-        <div class="container"> 
+        <div class="container">
             <nav class="nav">
                 <div class="logo">
                     <a href="index.html" class="logo-link">
@@ -36,7 +37,7 @@
                     <span class="logo-tagline">We make standard audio</span>
                 </div>
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
+                    <li><a aria-current="page" href="index.html">Home</a></li>
                     <li><a href="about_us.html">About us</a></li>
                     <li><a href="history.html">History</a></li>
                     <li><a href="development.html">Development</a></li>
@@ -59,69 +60,70 @@
 
     <main class="main">
         <!-- 히어로 섹션 -->
-        <section class="hero">
-            <div class="hero__content">
-                <h1 class="hero__title">A49</h1>
-                <p class="hero__tagline">We make standard audio</p>
-            </div>
-        </section>
-
-        <!-- 슬라이드쇼 섹션 -->
-        <section class="slideshow-section">
-            <div class="slideshow-container">
+        <section class="slideshow-container" aria-label="시설 및 장비">
                 <div class="slideshow-track">
                     <div class="slide active">
-                        <img src="assets/images/slideshow/slideshow_1.jpg" alt="무향실">
+                        <img fetchpriority="high" src="assets/web/slideshow_1.webp" alt="무향실">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_2.jpg" alt="돌비룸">
+                        <img src="assets/web/slideshow_2.webp" alt="돌비룸">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_3.jpg" alt="AP">
+                        <img src="assets/web/slideshow_3.webp" alt="AP">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_4.jpg" alt="KLIPPEL">
+                        <img src="assets/web/slideshow_4.webp" alt="KLIPPEL">
                         <div class="slide-overlay"></div>
                     </div>
                     <div class="slide">
-                        <img src="assets/images/slideshow/slideshow_5.jpg" alt="AP2">
+                        <img src="assets/web/slideshow_5.webp" alt="AP2">
                         <div class="slide-overlay"></div>
                     </div>
                 </div>
-                <div class="slideshow-indicators">
-                    <span class="indicator active" data-slide="0"></span>
-                    <span class="indicator" data-slide="1"></span>
-                    <span class="indicator" data-slide="2"></span>
-                    <span class="indicator" data-slide="3"></span>
-                    <span class="indicator" data-slide="4"></span>
+
+                <div class="container hero">
+                    <div class="hero__content">
+                        <h1>We make <br><span>standard audio</span></h1>
+                    </div>
+                    <div class="console">
+                        <button class="slideshow-arrow prev" aria-label="이전 사진">←</button>
+                        <button type="button" class="playback" data-pause="슬라이드쇼 일시정지" data-play="슬라이드쇼 재생" aria-label="슬라이드쇼 일시정지">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                <path class="pause-icon" d="M3 2h3v12H3zM10 2h3v12h-3z"/>
+                                <path class="play-icon" d="M3 1l11 7-11 7z"/>
+                            </svg>
+                        </button>
+                        <button class="slideshow-arrow next" aria-label="다음 사진">→</button>
+                    </div>
                 </div>
-                <button class="slideshow-arrow prev" aria-label="Previous slide">&#10094;</button>
-                <button class="slideshow-arrow next" aria-label="Next slide">&#10095;</button>
-            </div>
         </section>
 
-        <!-- 회사 소개 -->
         <section class="description-section">
             <div class="container">
                 <div class="description-content">
                     <h2 class="description-title">토탈 음향 솔루션 제공</h2>
-                    <p class="description-text">음향공학 전문가의 정확한 음향 측정, 분석과 최신 음향기술을 활용하여 음향기기가 가진 최상의 음질을 제공합니다.</p>
                     <div class="services-grid">
-                        <div class="service-item">
+                        <a class="service-item" href="service.html">
+                            <span class="service-number" aria-hidden="true">01</span>
                             <h3>음향 설계</h3>
                             <p>청음실, 스튜디오, 대규모 공연장, 전시 공간 등 현장 조건에 맞는 최상의 음향을 제공합니다.</p>
-                        </div>
-                        <div class="service-item">
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="service-item" href="service.html">
+                            <span class="service-number" aria-hidden="true">02</span>
                             <h3>음향 튜닝</h3>
                             <p>국제 표준 음향 측정 및 분석 장비와 인공지능 오디오 및 최신 신호처리를 통해 기존에는 불가능했던 최상의 사운드를 제공합니다</p>
-                        </div>
-                        <div class="service-item">
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <a class="service-item" href="development.html">
+                            <span class="service-number" aria-hidden="true">03</span>
                             <h3>제품 개발</h3>
                             <p>최신 음향공학 이론, 음향 측정 및 분석 장비를 이용하여 가성비 높은 제품을 개발 및 공급합니다 </p>
-                        </div>
+                            <span class="service-arrow" aria-hidden="true">↗</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -144,14 +146,14 @@
                         <li>음향 기술 용역</li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-contact">
                     <h4>연락처</h4>
-                    <p>전화: 010-2711-1707</p>
+                    <p>전화: <a href="tel:+821027111707">010-2711-1707</a></p>
                     <p>이메일: <a href="mailto:a49service@a49.co.kr">a49service@a49.co.kr</a></p>
                     <p>주소: 경기도 고양시 일산동구 호수로 678 삼성스위트오피스텔 704호 (우편번호: 10364)</p>
                 </div>
-                
+
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 (주)에이49. All rights reserved.</p>

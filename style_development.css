@@ -18,14 +18,6 @@
     border-radius: 12px;
     overflow: hidden;
     border: 1px solid rgba(192, 192, 192, 0.2);
-    transition: var(--transition);
-    cursor: pointer;
-}
-
-.development-card:hover {
-    transform: translateY(-3px);
-    border-color: rgba(192, 192, 192, 0.4);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
 }
 
 .development-image {
@@ -42,21 +34,11 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
-    transition: var(--transition);
 }
 
+/* The detail view is disabled in both language versions. */
 .development-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.8);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: var(--transition);
+    display: none;
 }
 
 .development-info {
@@ -125,18 +107,6 @@
     overflow-y: auto;
     position: relative;
     border: 1px solid rgba(192, 192, 192, 0.3);
-    animation: modalSlideIn 0.3s ease-out;
-}
-
-@keyframes modalSlideIn {
-    from {
-        opacity: 0;
-        transform: scale(0.9);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
 }
 
 .modal-close {
@@ -237,3 +207,9 @@
     font-weight: 600;
     color: var(--silver);
 }
+
+.development-grid { gap: 1.5rem; }
+.development-info { padding: 1.5rem; }
+.development-category { font-size: 1rem; font-weight: 500; }
+.development-description { color: #ddd; line-height: 1.75; }
+.feature { font-size: .9rem; color: #ddd; }

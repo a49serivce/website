@@ -1,0 +1,89 @@
+:root {
+    --edge: clamp(22px, 6vw, 112px);
+    --bar: 80px;
+    --measure: 1380px;
+}
+html { scroll-padding-top:var(--bar); }
+body { background:#090909; }
+body .container, .main .container, .footer .container { width:min(calc(100% - 2 * var(--edge)),var(--measure)); max-width:none; margin-inline:auto; padding-inline:0; }
+body:not(.page-index) .main { padding: clamp(46px,6vw,100px) 0 clamp(70px,9vw,136px); }
+.main > .section-header { width:min(calc(100% - 2 * var(--edge)),var(--measure)); margin-inline:auto; }
+.section-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-bottom:clamp(24px,3vw,48px);
+    border-bottom:1px solid #444;
+    text-align:left;
+    margin-bottom:clamp(32px,4vw,64px);
+}
+.section-header h1 { color:white; font:500 clamp(38px,6vw,94px)/1.1 "Helvetica Neue",Arial,sans-serif; letter-spacing:-.05em; }
+.timeline { max-width:none; border-top:0; }
+.timeline-item:first-child { border:0; padding-top:0; }
+.timeline-content { grid-template-columns:22% minmax(0,1fr); }
+.timeline-content h3 { font-size:clamp(30px,3vw,46px); font-weight:400; letter-spacing:-.04em; }
+.timeline-content p { font-size:1.04rem; }
+.ceo-content { max-width:none; grid-template-columns:minmax(0,1fr) minmax(0,1.65fr); gap:6vw; }
+.ceo-image img { max-width:none; border-radius:0; box-shadow:none; }
+.ceo-message { max-width: 40em; }
+.ceo-message p:first-child { font-size:1.3rem; color:white; }
+.company-card,.service-item-card,.development-card,.tech-card { background:none; border:0; border-radius:0; padding:0; }
+.company-card { border-top:1px solid #555; padding-top:24px; }
+.mission-statement { background:#141414; border:0; border-radius:0; padding:3rem 1rem; }
+.service-category { display:grid; grid-template-columns:25% minmax(0,1fr); gap:24px; padding-bottom:2.5rem; border-bottom:1px solid #383838; }
+.service-category + .service-category { margin-top:2.5rem; }
+.category-title { font-weight:500; font-size:clamp(24px,2vw,34px); margin:0; padding:0; border:none; }
+.service-items-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:2vw; }
+.service-item-card h4 { margin-bottom:1rem; }
+.service-item-card p { color:#bbb; }
+.development-grid { max-width:none; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.5vw; }
+.development-image { background:#111; padding-top:78%; }
+.development-info,.tech-card__content { padding:22px 0 0; }
+.development-info h3 { font-weight:500; }
+.feature { background:none; border:none; padding:0; color:#aaa; }
+.feature + .feature::before { content:'· '; }
+.category-nav,.technology-grid { background:none; border:0; padding:0; }
+.category-nav__content { justify-content:flex-start; gap:8px 24px; margin-bottom:36px; }
+.category-btn { padding:8px 0; font-size:15px; color:#aaa; border:0; border-radius:0; border-bottom:1px solid transparent; background:none; }
+.category-btn:hover,.category-btn--active { border-color:white; color:white; }
+.tech-card { display:flex; flex-direction:column; }
+.tech-card__image { height:clamp(180px,16vw,245px); padding:12px; }
+.tech-card__header { display:flex; flex-direction:column-reverse; gap:6px; }
+.tech-card__type { padding:0; background:none; color:#aaa; font-size:14px; }
+.tech-card__name { font-size:1.22rem; margin:0; }
+.tech-card__description { color:#c2c2c2; font-size:16px; }
+.technology-grid .grid { gap:48px 2vw; }
+body .footer { background:#101010; border-top:1px solid #333; padding:clamp(40px,6vw,90px) 0 24px; }
+.footer .footer-content { max-width:none; }
+.footer .footer-content h3 { color:white; font-size:1.6rem; }
+.footer .footer-content h4 { font-size:16px; }
+.footer .footer-content :is(li,p) { font-size:15px; font-style:normal; }
+.footer .footer-bottom { text-align:left; padding-top:20px; }
+.footer .footer-bottom p { font-size:13px; }
+@media(max-width:1050px) {
+    .service-category { grid-template-columns:1fr; }
+    .service-items-grid { gap:24px; }
+}
+@media(max-width:768px) {
+    :root { --bar:65px; }
+    .logo-text { font-size:29px; }
+    .ceo-content,.development-grid,.service-items-grid { grid-template-columns:1fr; }
+    .development-grid { gap:52px; }
+    .service-item-card h4 { margin-bottom:6px; }
+    .category-nav__content { grid-template-columns:1fr 1fr; gap:8px; display:grid; }
+    .category-btn:first-child { grid-column:1/-1; }
+    .category-btn { padding:7px; border:1px solid #333; font-size:14px; }
+    .category-btn--active { border-color:#eee; }
+    .tech-card__image { height:200px; }
+    .timeline-content p { font-size:1rem; }
+}
+
+.page-about_us .section-header { display:block; }
+.section-header .description-text {
+    max-width: 42em;
+    margin: 1.2em 0 0;
+    font-size: clamp(17px, 1.35vw, 22px);
+    color: #ccc;
+    line-height: 1.75;
+    text-wrap: balance;
+}
